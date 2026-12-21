@@ -1,6 +1,6 @@
 /* しずかなカメラ サポート
    色はアプリのアイコンとストアのスクリーンショットに合わせる（夜空の紺、月の色）。
-   scripts/store_caption.py の NAVY (14,27,64) と CREAM (244,215,155)。 */
+   tools/store-caption/store_caption.py の NAVY (14,27,64) と CREAM (244,215,155)。 */
 :root {
   color-scheme: light dark;
   --navy: #0e1b40;
